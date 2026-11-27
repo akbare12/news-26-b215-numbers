@@ -28,9 +28,9 @@ by five European nations.
 
 ## DATE CHECK — deliberately left out (not 26 Nov)
 
-Huawei convicted (24 Nov) · Nvidia AI-server halt (25 Nov) · Belgium
-general strike (25 Nov) · Trump-Putin-Xi Shenzhen summit (25 Nov) ·
-UNRWA funding row (25 Nov) · COP31 fails with no deal (22 Nov) ·
+Huawei convicted (24 Nov) · Nvidia shares -3.91% — Wed close, 25 Nov · Belgium
+general strike (23 Nov) · Trump-Putin-Xi Shenzhen summit (19 Nov) ·
+UNRWA funding row (not 26 Nov) · COP31 fails with no deal (22 Nov) ·
 Australia-Solomon pact (25 Nov).
 
 ## How to build

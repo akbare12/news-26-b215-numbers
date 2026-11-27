@@ -206,10 +206,10 @@ UTC = [
 
 DATECHECK = [
     "Huawei convicted \u00b7 24 Nov",
-    "Nvidia AI-server halt \u00b7 25 Nov",
-    "Belgium general strike \u00b7 25 Nov",
-    "Trump-Putin-Xi Shenzhen summit \u00b7 25 Nov",
-    "UNRWA funding row \u00b7 25 Nov",
+    "Nvidia shares -3.91% \u2014 Wed close, 25 Nov",
+    "Belgium general strike \u00b7 23 Nov",
+    "Trump-Putin-Xi Shenzhen summit \u00b7 19 Nov",
+    "UNRWA funding row \u2014 not 26 Nov",
     "COP31 fails with no deal \u00b7 22 Nov",
     "Australia-Solomon pact \u00b7 25 Nov",
 ]
